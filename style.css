@@ -1,0 +1,403 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4f4f4f;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    height: 50px;
+    padding: 5px 12px;
+    background: #fff;
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 18px;
+    font-weight: bold;
+    color: #3976c8;
+    letter-spacing: 1px;
+    margin-right: 18px;
+}
+
+.nav-link {
+    font-size: 14px;
+    color: #555 !important;
+    padding: 8px 10px !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #3976c8 !important;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.icon-btn,
+.profile-btn {
+    background: none;
+    border: none;
+    color: #555;
+    cursor: pointer;
+    position: relative;
+    font-size: 16px;
+}
+
+.icon-btn:hover {
+    color: #3976c8;
+}
+
+.count {
+    font-size: 10px;
+    margin-left: 3px;
+}
+
+.notification-count {
+    position: absolute;
+    top: -9px;
+    right: -8px;
+    background: #dc3545;
+    color: white;
+    width: 15px;
+    height: 15px;
+    line-height: 15px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+.profile-btn img {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Hero Section */
+.hero {
+    height: 510px;
+    width: 100%;
+    background-image: url("../img/4.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.58);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    padding: 15px;
+}
+
+.hero-content h1 {
+    font-size: 34px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    color: #222;
+}
+
+
+/* Cards Section */
+.cards-section {
+    max-width: 950px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.card {
+    height: 100%;
+    border: none;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 202px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.card-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.card-button {
+    font-size: 11px;
+    padding: 8px 22px;
+    border-radius: 4px;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.18);
+    transition: 0.3s;
+}
+
+.card-button:hover {
+    transform: scale(1.05);
+}
+
+
+/* Social Bar */
+.social-bar {
+    background: #fafafa;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 22px 0;
+    font-size: 14px;
+    color: #757575;
+}
+
+.social-container {
+    max-width: 950px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.social-icons a {
+    color: #757575;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #3976c8;
+    transform: translateY(-3px);
+}
+
+
+/* Footer */
+footer {
+    background: white;
+    color: #757575;
+    font-size: 14px;
+}
+
+.footer-content {
+    max-width: 950px;
+    padding-top: 40px;
+    padding-bottom: 25px;
+}
+
+.footer-content h6 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.footer-content h6 i {
+    margin-right: 10px;
+}
+
+.footer-content p {
+    line-height: 1.65;
+    margin-bottom: 8px;
+}
+
+.footer-content a {
+    display: block;
+    color: #757575;
+    text-decoration: none;
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+
+.footer-content a:hover {
+    color: #3976c8;
+    padding-left: 4px;
+}
+
+.footer-content p i {
+    width: 14px;
+    margin-right: 12px;
+}
+
+
+/* Copyright */
+.copyright {
+    background: #eee;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+
+/* Toast Message */
+.toast-message {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #333;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.3s;
+    z-index: 2000;
+    font-size: 14px;
+}
+
+.toast-message.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* Tablet */
+@media (max-width: 991px) {
+
+    .navbar {
+        height: auto;
+        min-height: 50px;
+    }
+
+    .nav-icons {
+        padding: 12px 0;
+    }
+
+    .cards-section {
+        max-width: 720px;
+    }
+
+    .footer-content,
+    .social-container {
+        max-width: 720px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .hero {
+        height: 430px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-btn {
+        font-size: 10px;
+        padding: 9px 12px;
+    }
+
+    .cards-section {
+        padding: 25px 20px;
+    }
+
+    .card-img-top {
+        height: 220px;
+    }
+
+    .social-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .social-icons {
+        gap: 22px;
+    }
+
+    .footer-content {
+        padding: 30px 25px;
+    }
+
+    .toast-message {
+        right: 15px;
+        left: 15px;
+        text-align: center;
+    }
+}
